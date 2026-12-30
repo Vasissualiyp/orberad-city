@@ -1,4 +1,4 @@
-"""City: an office building in which the agents of agentctl-core work."""
+"""City: an office building in which the agents of orberad work."""
 
 from __future__ import annotations
 

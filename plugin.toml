@@ -18,4 +18,4 @@ commands = []
 services = []
 
 [entry]
-python = "actl_city:contributor"
+python = "orberad_city:contributor"
