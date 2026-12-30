@@ -1,0 +1,21 @@
+manifest = 1
+id = "city"
+name = "City"
+version = "0.1.0"
+description = "A calm office building in which your agents work, live and as a replay of the day."
+license = "AGPL-3.0-or-later"
+
+[requires]
+core = ">=1.2,<2"
+
+[optional]
+
+[python]
+dependencies = []
+
+[system]
+commands = []
+services = []
+
+[entry]
+python = "actl_city:contributor"
